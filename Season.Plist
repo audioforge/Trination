@@ -9,9 +9,9 @@
 		<key>Crowns</key>
 		<integer>1</integer>
 		<key>Handicap</key>
-		<real>147.1428571428571</real>
+		<real>147.14285714285711</real>
 		<key>Last120d</key>
-		<integer>12</integer>
+		<integer>11</integer>
 		<key>Points</key>
 		<integer>3</integer>
 	</dict>
@@ -74,7 +74,7 @@
 		<key>Crowns</key>
 		<integer>3</integer>
 		<key>Handicap</key>
-		<real>37.71428571428578</real>
+		<real>43.14285714285711</real>
 		<key>Last120d</key>
 		<integer>13</integer>
 		<key>Points</key>
@@ -87,7 +87,7 @@
 		<key>Crowns</key>
 		<integer>0</integer>
 		<key>Handicap</key>
-		<real>-55.71428571428578</real>
+		<real>-55.714285714285779</real>
 		<key>Last120d</key>
 		<integer>1</integer>
 		<key>Points</key>
@@ -100,7 +100,7 @@
 		<key>Crowns</key>
 		<integer>3</integer>
 		<key>Handicap</key>
-		<real>222.8571428571429</real>
+		<real>256.28571428571422</real>
 		<key>Last120d</key>
 		<integer>10</integer>
 		<key>Points</key>
@@ -113,7 +113,7 @@
 		<key>Crowns</key>
 		<integer>1</integer>
 		<key>Handicap</key>
-		<real>16.28571428571422</real>
+		<real>16.285714285714221</real>
 		<key>Last120d</key>
 		<integer>3</integer>
 		<key>Points</key>
